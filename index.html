@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101810">
+<title>FITNESS PRO | Transforma o teu corpo</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+ font-family:Arial,sans-serif;
+ background:#101510;
+ color:white;
+ line-height:1.6;
+}
+header{
+ background:#18221a;
+ padding:18px 7%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+}
+.logo{font-size:25px;font-weight:900;color:#7cff65}
+nav a{
+ color:white;text-decoration:none;
+ margin:8px;font-size:14px;
+}
+.hero{
+ min-height:490px;
+ padding:90px 8%;
+ display:flex;
+ align-items:center;
+ background:linear-gradient(90deg,#101510 15%,#101510bb),
+ url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1400')
+ center/cover;
+}
+.hero h1{font-size:clamp(38px,7vw,65px);line-height:1.1}
+.hero h1 span{color:#7cff65}
+.hero p{margin:22px 0;max-width:520px;color:#ddd}
+.btn{
+ display:inline-block;
+ background:#7cff65;color:#101510;
+ padding:14px 25px;border-radius:7px;
+ text-decoration:none;font-weight:bold;
+ border:0;cursor:pointer;
+}
+section{padding:65px 8%}
+.section-title{text-align:center;margin-bottom:35px}
+.section-title h2{font-size:32px;color:#7cff65}
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:22px;
+}
+.card{
+ background:#1c281e;
+ border:1px solid #344a36;
+ border-radius:12px;
+ overflow:hidden;
+}
+.card img{width:100%;height:180px;object-fit:cover}
+.card-content{padding:20px}
+.card h3{color:#7cff65;margin-bottom:10px}
+.card p{color:#ccc;font-size:14px}
+.card-content a{margin-top:15px}
+.bmi{
+ max-width:500px;margin:auto;
+ background:#1c281e;padding:28px;
+ border-radius:12px;
+}
+input{
+ width:100%;padding:13px;
+ margin:10px 0 18px;
+ border-radius:6px;border:1px solid #536453;
+ background:#101510;color:white;
+}
+#resultado{margin-top:18px;color:#7cff65;font-weight:bold}
+.contact{text-align:center;background:#1c281e}
+footer{
+ padding:25px;text-align:center;
+ background:#080d09;color:#aaa;
+}
+@media(max-width:600px){
+ header{justify-content:center;gap:12px}
+ nav{text-align:center}
+ nav a{margin:5px}
+ .hero{padding:65px 7%;min-height:420px}
+ section{padding:50px 6%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">FITNESS PRO</div>
+ <nav>
+  <a href="#inicio">Início</a>
+  <a href="#treinos">Treinos</a>
+  <a href="#nutricao">Nutrição</a>
+  <a href="#imc">Calculadora</a>
+  <a href="#contacto">Contacto</a>
+ </nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <div>
+  <h1>SUPERA OS TEUS<br><span>LIMITES!</span></h1>
+  <p>
+   O teu corpo pode alcançar muito mais.
+   Treina com determinação, alimenta-te bem
+   e transforma a tua vida com FITNESS PRO.
+  </p>
+  <a class="btn" href="#treinos">COMEÇAR AGORA</a>
+ </div>
+</section>
+
+<section id="treinos">
+ <div class="section-title">
+  <h2>PLANOS DE TREINO</h2>
+  <p>Escolhe o teu próximo desafio.</p>
+ </div>
+
+ <div class="cards">
+  <article class="card">
+   <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=700" alt="Treino de força">
+   <div class="card-content">
+    <h3>Ganho de Massa</h3>
+    <p>Treinos de força para desenvolver músculos e aumentar a resistência.</p>
+   </div>
+  </article>
+
+  <article class="card">
+   <img src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=700" alt="Treino cardiovascular">
+   <div class="card-content">
+    <h3>Perda de Peso</h3>
+    <p>Exercícios cardiovasculares e atividades para melhorar a condição física.</p>
+   </div>
+  </article>
+
+  <article class="card">
+   <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=700" alt="Exercício físico">
+   <div class="card-content">
+    <h3>Condicionamento</h3>
+    <p>Melhora a força, a mobilidade e a resistência do teu corpo.</p>
+   </div>
+  </article>
+ </div>
+</section>
+
+<section id="nutricao">
+ <div class="section-title">
+  <h2>NUTRIÇÃO INTELIGENTE</h2>
+  <p>Uma boa alimentação também faz parte dos resultados.</p>
+ </div>
+
+ <div class="cards">
+  <article class="card">
+   <div class="card-content">
+    <h3>Proteínas</h3>
+    <p>Inclui ovos, peixe, feijão e outras fontes de proteína nas refeições.</p>
+   </div>
+  </article>
+  <article class="card">
+   <div class="card-content">
+    <h3>Hidratação</h3>
+    <p>Bebe água regularmente durante o dia e durante os exercícios.</p>
+   </div>
+  </article>
+  <article class="card">
+   <div class="card-content">
+    <h3>Equilíbrio</h3>
+    <p>Combina frutas, vegetais, cereais e alimentos variados.</p>
+   </div>
+  </article>
+ </div>
+</section>
+
+<section id="imc">
+ <div class="section-title">
+  <h2>CALCULADORA DE IMC</h2>
+  <p>Calcula o teu Índice de Massa Corporal.</p>
+ </div>
+
+ <div class="bmi">
+  <label for="peso">Peso (kg)</label>
+  <input type="number" id="peso" placeholder="Ex.: 70" min="1">
+
+  <label for="altura">Altura (metros)</label>
+  <input type="number" id="altura" placeholder="Ex.: 1.75" step="0.01" min="0.5">
+
+  <button class="btn" onclick="calcularIMC()">CALCULAR IMC</button>
+
+  <div id="resultado" aria-live="polite"></div>
+ </div>
+</section>
+
+<section class="contact" id="contacto">
+ <div class="section-title">
+  <h2>O TEU FUTURO COMEÇA HOJE!</h2>
+  <p>Define os teus objetivos. Mantém a disciplina. Continua a evoluir.</p>
+ </div>
+ <a href="#inicio" class="btn">VAMOS TREINAR</a>
+</section>
+</main>
+
+<footer>
+ <p>© 2026 FITNESS PRO. Todos os direitos reservados.</p>
+ <p>DISCIPLINA • FORÇA • RESULTADOS</p>
+</footer>
+
+<script>
+function calcularIMC(){
+ const peso=parseFloat(document.getElementById('peso').value);
+ const altura=parseFloat(document.getElementById('altura').value);
+ const resultado=document.getElementById('resultado');
+
+ if(!peso || !altura || peso<=0 || altura<=0){
+  resultado.textContent="Introduz um peso e uma altura válidos.";
+  return;
+ }
+
+ const imc=peso/(altura*altura);
+ let classificacao="";
+
+ if(imc<18.5) classificacao="Abaixo do peso";
+ else if(imc<25) classificacao="Peso normal";
+ else if(imc<30) classificacao="Excesso de peso";
+ else classificacao="Obesidade";
+
+ resultado.innerHTML="O teu IMC: "+imc.toFixed(1)+
+ "<br>Classificação: "+classificacao+
+ "<br><small>O IMC é apenas um indicador geral.</small>";
+}
+</script>
+
+</body>
+</html>

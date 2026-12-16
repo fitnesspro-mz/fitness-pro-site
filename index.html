@@ -2,260 +2,215 @@
 <!DOCTYPE html>
 <html lang="pt">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#07110d">
-  <title>FITNESS PRO | Transforma o teu corpo</title>
-  <style>
-    :root {
-      --green: #20d879;
-      --dark: #07110d;
-      --panel: #101d16;
-      --white: #f5fff8;
-      --muted: #a9b9af;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: Arial, sans-serif;
-      background: var(--dark);
-      color: var(--white);
-      line-height: 1.6;
-    }
-    a { color: inherit; text-decoration: none; }
-    .container { width: min(1120px, 90%); margin: auto; }
-    header {
-      position: sticky; top: 0; z-index: 10;
-      background: rgba(7,17,13,.96);
-      border-bottom: 1px solid #203329;
-    }
-    nav {
-      min-height: 72px; display: flex; align-items: center;
-      justify-content: space-between; gap: 20px;
-    }
-    .logo { font-size: 23px; font-weight: 900; letter-spacing: 1px; }
-    .logo span { color: var(--green); }
-    .links { display: flex; gap: 22px; flex-wrap: wrap; }
-    .links a { color: var(--muted); font-size: 14px; }
-    .links a:hover { color: var(--green); }
-    .hero {
-      min-height: 590px; display: flex; align-items: center;
-      background:
-        linear-gradient(90deg, rgba(3,12,7,.96), rgba(3,12,7,.45)),
-        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1800&q=85") center/cover;
-    }
-    .hero-content { max-width: 650px; padding: 85px 0; }
-    .tag { color: var(--green); font-weight: bold; letter-spacing: 3px; }
-    h1 { font-size: clamp(42px, 7vw, 76px); line-height: 1.05; margin: 18px 0; }
-    h1 span, h2 span { color: var(--green); }
-    .hero p { color: #d0ddd4; max-width: 540px; margin-bottom: 28px; }
-    .btn {
-      display: inline-block; padding: 13px 22px; border-radius: 7px;
-      background: var(--green); color: #061109; font-weight: 800;
-      border: 0; cursor: pointer;
-    }
-    .btn:hover { filter: brightness(1.1); transform: translateY(-1px); }
-    .btn-outline {
-      background: transparent; border: 1px solid var(--green);
-      color: var(--green); margin-left: 9px;
-    }
-    section { padding: 78px 0; }
-    .section-title { text-align: center; margin-bottom: 38px; }
-    .section-title h2 { font-size: clamp(30px, 5vw, 43px); }
-    .section-title p { color: var(--muted); margin-top: 8px; }
-    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-    .card {
-      background: var(--panel); border: 1px solid #203329;
-      border-radius: 13px; overflow: hidden;
-    }
-    .card img { width: 100%; height: 215px; object-fit: cover; display: block; }
-    .card-body { padding: 22px; }
-    .card h3 { margin-bottom: 8px; font-size: 21px; }
-    .card p { color: var(--muted); font-size: 14px; }
-    .price { color: var(--green); font-size: 24px; font-weight: 900; margin: 12px 0; }
-    .features {
-      display: grid; grid-template-columns: repeat(3, 1fr);
-      gap: 18px; margin-top: 30px;
-    }
-    .feature {
-      padding: 23px; background: var(--panel);
-      border-radius: 10px; border: 1px solid #203329;
-    }
-    .feature strong { color: var(--green); display: block; font-size: 19px; margin-bottom: 7px; }
-    .nutrition { background: #0b1710; }
-    .calculator {
-      max-width: 600px; margin: auto; padding: 28px;
-      background: var(--panel); border: 1px solid #203329; border-radius: 13px;
-    }
-    label { display: block; color: var(--muted); margin: 13px 0 6px; }
-    input {
-      width: 100%; padding: 13px; border-radius: 7px;
-      border: 1px solid #405448; background: #07110d;
-      color: white; font-size: 16px;
-    }
-    #resultado { margin-top: 18px; color: var(--green); font-weight: bold; }
-    .contact {
-      text-align: center;
-      background: linear-gradient(135deg, #10271a, #07110d);
-    }
-    .contact p { color: var(--muted); margin: 12px auto 24px; max-width: 570px; }
-    footer { padding: 25px 0; text-align: center; color: var(--muted); border-top: 1px solid #203329; }
-    @media (max-width: 760px) {
-      nav { padding: 15px 0; align-items: flex-start; flex-direction: column; }
-      .links { gap: 13px; }
-      .grid, .features { grid-template-columns: 1fr; }
-      .hero { min-height: 520px; }
-      .btn-outline { margin: 12px 0 0; }
-      section { padding: 58px 0; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FITNESS PRO - Treina melhor, vive melhor.">
+<title>FITNESS PRO | O teu próximo nível</title>
+<style>
+:root{--green:#00d084;--dark:#080d0b;--panel:#111a16;--white:#f5f7f6;--muted:#aab5af}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:var(--dark);color:var(--white);line-height:1.6}
+a{text-decoration:none;color:inherit}
+header{background:#080d0bf2;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10;border-bottom:1px solid #26332c}
+.logo{font-size:24px;font-weight:900;letter-spacing:1px}
+.logo span{color:var(--green)}
+nav{display:flex;gap:22px;align-items:center}
+nav a{font-size:14px;color:#ddd}
+nav a:hover{color:var(--green)}
+.btn{display:inline-block;background:var(--green);color:#06110b;padding:13px 22px;border-radius:5px;font-weight:bold;border:0;cursor:pointer}
+.btn:hover{background:#00ed96}
+.hero{min-height:570px;padding:100px 8%;display:flex;align-items:center;background:linear-gradient(90deg,#080d0bf5 15%,#080d0b99 65%,#080d0b55),url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{max-width:650px}
+.tag{color:var(--green);font-weight:bold;letter-spacing:3px;font-size:13px}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.05;margin:18px 0}
+h1 span{color:var(--green)}
+.hero p{color:#d4ddd8;font-size:18px;max-width:530px;margin-bottom:28px}
+section{padding:75px 8%}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:36px;margin-bottom:8px}
+.section-title p{color:var(--muted)}
+.green{color:var(--green)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--panel);border:1px solid #26352d;border-radius:10px;overflow:hidden}
+.card img{width:100%;height:210px;object-fit:cover;display:block}
+.card-content{padding:23px}
+.card h3{font-size:21px;margin-bottom:9px}
+.card p{color:var(--muted);font-size:14px}
+.card .more{display:inline-block;margin-top:16px;color:var(--green);font-weight:bold}
+.about{background:#0d1511;display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.about img{width:100%;height:370px;object-fit:cover;border-radius:10px}
+.about p{color:var(--muted);margin:15px 0}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.features div{background:var(--panel);padding:13px;border-radius:6px}
+.features span{color:var(--green);font-weight:bold;margin-right:7px}
+.nutrition{background:#0d1511}
+.calculator{max-width:600px;margin:auto;background:var(--panel);padding:30px;border-radius:12px;border:1px solid #26352d}
+.calculator label{display:block;margin:15px 0 6px}
+.calculator input{width:100%;padding:14px;background:#080d0b;border:1px solid #405047;border-radius:5px;color:white;font-size:16px}
+.calculator button{margin-top:20px;width:100%}
+#result{margin-top:20px;padding:15px;background:#080d0b;border-radius:6px;color:var(--green);font-weight:bold;text-align:center}
+.contact{text-align:center;background:linear-gradient(90deg,#07120cdd,#07120cdd),url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=85') center/cover}
+.contact p{color:#d4ddd8;margin:12px 0 25px}
+footer{padding:28px 8%;text-align:center;background:#050907;color:var(--muted);font-size:13px}
+footer span{color:var(--green)}
+@media(max-width:800px){
+ header{flex-direction:column;gap:14px}
+ nav{flex-wrap:wrap;justify-content:center;gap:13px}
+ nav a{font-size:12px}
+ .cards{grid-template-columns:1fr}
+ .about{grid-template-columns:1fr}
+ .about img{height:260px}
+ section{padding:55px 6%}
+ .hero{min-height:520px;padding:75px 7%}
+ .features{grid-template-columns:1fr}
+}
+</style>
 </head>
 <body>
 
 <header>
-  <nav class="container">
-    <a class="logo" href="#inicio">FITNESS<span>PRO</span></a>
-    <div class="links">
-      <a href="#inicio">Início</a>
-      <a href="#treinos">Treinos</a>
-      <a href="#nutricao">Nutrição</a>
-      <a href="#calculadora">Calculadora</a>
-      <a href="#contacto">Contacto</a>
-    </div>
-  </nav>
+ <a class="logo" href="#inicio">FITNESS <span>PRO</span></a>
+ <nav>
+  <a href="#inicio">Início</a>
+  <a href="#treinos">Treinos</a>
+  <a href="#sobre">Sobre</a>
+  <a href="#nutricao">Nutrição</a>
+  <a href="#calculadora">Calculadora</a>
+  <a href="#contacto">Contacto</a>
+ </nav>
 </header>
 
 <main>
-  <section class="hero" id="inicio">
-    <div class="container hero-content">
-      <div class="tag">A TUA MUDANÇA COMEÇA AQUI</div>
-      <h1>SUPERA OS TEUS <span>LIMITES!</span></h1>
-      <p>
-        Constrói força, melhora a tua saúde e alcança os teus objetivos.
-        O teu próximo nível começa com uma decisão.
-      </p>
-      <a class="btn" href="#treinos">Explorar treinos</a>
-      <a class="btn btn-outline" href="#contacto">Fala connosco</a>
-    </div>
-  </section>
+<section class="hero" id="inicio">
+ <div class="hero-content">
+  <div class="tag">A TUA MUDANÇA COMEÇA HOJE</div>
+  <h1>SUPERA OS TEUS <span>LIMITES!</span></h1>
+  <p>Constrói força, melhora a tua saúde e transforma o teu corpo. O teu próximo nível começa com uma decisão.</p>
+  <a class="btn" href="#treinos">EXPLORAR TREINOS</a>
+ </div>
+</section>
 
-  <section id="treinos">
-    <div class="container">
-      <div class="section-title">
-        <h2>ESCOLHE O TEU <span>TREINO</span></h2>
-        <p>Programas para diferentes objetivos e níveis de experiência.</p>
-      </div>
-      <div class="grid">
-        <article class="card">
-          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=80" alt="Treino de força no ginásio">
-          <div class="card-body">
-            <h3>Força e músculos</h3>
-            <p>Exercícios para desenvolver força, resistência e massa muscular.</p>
-          </div>
-        </article>
-        <article class="card">
-          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80" alt="Pessoa a fazer exercício físico">
-          <div class="card-body">
-            <h3>Cardio e resistência</h3>
-            <p>Melhora a condição física com movimento e consistência.</p>
-          </div>
-        </article>
-        <article class="card">
-          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80" alt="Treino funcional">
-          <div class="card-body">
-            <h3>Treino funcional</h3>
-            <p>Trabalha equilíbrio, mobilidade e movimentos do dia a dia.</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
+<section id="treinos">
+ <div class="section-title">
+  <div class="tag">TREINA COM OBJETIVO</div>
+  <h2>ESCOLHE O TEU <span class="green">TREINO</span></h2>
+  <p>Encontra o caminho certo para alcançar os teus objetivos.</p>
+ </div>
+ <div class="cards">
+  <article class="card">
+   <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=900&q=85" alt="Treino de musculação">
+   <div class="card-content">
+    <h3>Força e Massa Muscular</h3>
+    <p>Treinos de resistência para desenvolver força e trabalhar os principais grupos musculares.</p>
+    <a class="more" href="#contacto">Saber mais →</a>
+   </div>
+  </article>
+  <article class="card">
+   <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85" alt="Treino físico">
+   <div class="card-content">
+    <h3>Cardio e Resistência</h3>
+    <p>Melhora a tua condição física com exercícios cardiovasculares adaptados ao teu nível.</p>
+    <a class="more" href="#contacto">Saber mais →</a>
+   </div>
+  </article>
+  <article class="card">
+   <img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=900&q=85" alt="Treino funcional">
+   <div class="card-content">
+    <h3>Treino Funcional</h3>
+    <p>Desenvolve mobilidade, equilíbrio e coordenação para melhorar o teu desempenho diário.</p>
+    <a class="more" href="#contacto">Saber mais →</a>
+   </div>
+  </article>
+ </div>
+</section>
 
-  <section class="nutrition" id="nutricao">
-    <div class="container">
-      <div class="section-title">
-        <h2>NUTRIÇÃO COM <span>EQUILÍBRIO</span></h2>
-        <p>Boas escolhas alimentares também fazem parte da tua evolução.</p>
-      </div>
-      <div class="features">
-        <div class="feature">
-          <strong>Proteínas</strong>
-          <p>Peixe, ovos, feijão e outras fontes de proteína ajudam a compor uma alimentação equilibrada.</p>
-        </div>
-        <div class="feature">
-          <strong>Energia</strong>
-          <p>Xima, arroz, mandioca e batata podem fazer parte das tuas refeições.</p>
-        </div>
-        <div class="feature">
-          <strong>Hidratação</strong>
-          <p>Bebe água ao longo do dia e dá atenção à hidratação durante o exercício.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="about" id="sobre">
+ <div>
+  <div class="tag">SOBRE O FITNESS PRO</div>
+  <h2 style="font-size:36px;margin-top:12px">MAIS DO QUE UM GINÁSIO. <span class="green">UM ESTILO DE VIDA.</span></h2>
+  <p>O FITNESS PRO é um espaço de demonstração dedicado a quem deseja melhorar a sua condição física, desenvolver hábitos saudáveis e alcançar novos objetivos.</p>
+  <p>Com orientação, consistência e dedicação, cada treino pode ser um passo em direção a uma vida mais ativa.</p>
+  <div class="features">
+   <div><span>✓</span> Planos de treino</div>
+   <div><span>✓</span> Acompanhamento</div>
+   <div><span>✓</span> Vida saudável</div>
+   <div><span>✓</span> Motivação diária</div>
+  </div>
+ </div>
+ <img src="https://images.unsplash.com/photo-1534368270820-9de3d8053204?auto=format&fit=crop&w=1000&q=85" alt="Atleta a treinar no ginásio">
+</section>
 
-  <section id="calculadora">
-    <div class="container">
-      <div class="section-title">
-        <h2>CALCULADORA DE <span>IMC</span></h2>
-        <p>Insere os teus dados para calcular o Índice de Massa Corporal.</p>
-      </div>
-      <div class="calculator">
-        <label for="peso">Peso (kg)</label>
-        <input id="peso" type="number" min="1" step="0.1" placeholder="Ex.: 70">
-        <label for="altura">Altura (metros)</label>
-        <input id="altura" type="number" min="0.5" max="2.5" step="0.01" placeholder="Ex.: 1.75">
-        <br><br>
-        <button class="btn" type="button" onclick="calcularIMC()">Calcular IMC</button>
-        <div id="resultado" aria-live="polite"></div>
-        <p style="color:#a9b9af;font-size:12px;margin-top:14px;">
-          Nota: o IMC é apenas uma referência geral e não substitui uma avaliação profissional.
-        </p>
-      </div>
-    </div>
-  </section>
+<section class="nutrition" id="nutricao">
+ <div class="section-title">
+  <div class="tag">ALIMENTAÇÃO E EQUILÍBRIO</div>
+  <h2>NUTRIÇÃO PARA <span class="green">O TEU DIA</span></h2>
+  <p>Uma alimentação variada pode ajudar a apoiar os teus objetivos de treino.</p>
+ </div>
+ <div class="cards">
+  <article class="card"><div class="card-content">
+   <h3>Proteínas</h3>
+   <p>Peixe, ovos, feijão e outras fontes de proteína ajudam na construção e recuperação muscular.</p>
+  </div></article>
+  <article class="card"><div class="card-content">
+   <h3>Energia</h3>
+   <p>Alimentos como xima, arroz, mandioca e batata podem fazer parte de refeições equilibradas.</p>
+  </div></article>
+  <article class="card"><div class="card-content">
+   <h3>Hidratação</h3>
+   <p>Bebe água regularmente, especialmente durante e depois da atividade física.</p>
+  </div></article>
+ </div>
+</section>
 
-  <section class="contact" id="contacto">
-    <div class="container">
-      <div class="tag">ESTÁS PRONTO?</div>
-      <h2 style="font-size:clamp(30px,5vw,45px);margin-top:12px;">COMEÇA HOJE A TUA <span style="color:#20d879;">TRANSFORMAÇÃO</span></h2>
-      <p>Entra em contacto para conhecer os planos, horários e condições de inscrição.</p>
-      <a class="btn" href="https://wa.me/258XXXXXXXXX" target="_blank" rel="noopener">Contactar pelo WhatsApp</a>
-    </div>
-  </section>
+<section id="calculadora">
+ <div class="section-title">
+  <div class="tag">CONHECE O TEU ÍNDICE</div>
+  <h2>CALCULADORA DE <span class="green">IMC</span></h2>
+  <p>Introduz os teus dados para obter uma estimativa do índice de massa corporal.</p>
+ </div>
+ <div class="calculator">
+  <label for="peso">Peso (kg)</label>
+  <input id="peso" type="number" min="1" max="500" placeholder="Ex.: 70">
+  <label for="altura">Altura (metros)</label>
+  <input id="altura" type="number" min="0.5" max="2.8" step="0.01" placeholder="Ex.: 1.75">
+  <button class="btn" onclick="calcularIMC()">CALCULAR IMC</button>
+  <div id="result">O teu resultado aparecerá aqui.</div>
+  <p style="font-size:12px;color:#aab5af;margin-top:12px">O IMC é apenas uma estimativa geral. Não substitui uma avaliação de saúde individual.</p>
+ </div>
+</section>
+
+<section class="contact" id="contacto">
+ <div class="tag">ESTÁS PRONTO PARA COMEÇAR?</div>
+ <h2 style="font-size:38px;margin:12px 0">O TEU PRÓXIMO NÍVEL <span class="green">ESPERA POR TI.</span></h2>
+ <p>Entra em contacto para conhecer os planos e os serviços disponíveis.</p>
+ <a class="btn" href="https://wa.me/258XXXXXXXXX" target="_blank" rel="noopener">CONTACTAR PELO WHATSAPP</a>
+ <p style="font-size:12px;margin-top:15px">Demonstração de website — personalize o contacto para cada cliente.</p>
+</section>
 </main>
 
 <footer>
-  <div class="container">
-    © <span id="ano"></span> FITNESS PRO. Todos os direitos reservados.
-    <br>Modelo de demonstração para ginásios em Moçambique.
-  </div>
+ <p>© <span id="ano"></span> FITNESS PRO. Todos os direitos reservados.</p>
+ <p>Treina com propósito. Vive com energia.</p>
 </footer>
 
 <script>
-  function calcularIMC() {
-    const peso = parseFloat(document.getElementById("peso").value);
-    const altura = parseFloat(document.getElementById("altura").value);
-    const resultado = document.getElementById("resultado");
-
-    if (!peso || !altura || peso <= 0 || altura <= 0) {
-      resultado.textContent = "Por favor, introduz um peso e uma altura válidos.";
-      return;
-    }
-
-    const imc = peso / (altura * altura);
-    let classificacao = "";
-
-    if (imc < 18.5) classificacao = "Abaixo do peso";
-    else if (imc < 25) classificacao = "Faixa considerada normal";
-    else if (imc < 30) classificacao = "Acima do peso";
-    else classificacao = "Obesidade";
-
-    resultado.textContent = "O teu IMC é " + imc.toFixed(1) + " — " + classificacao + ".";
-  }
-
-  document.getElementById("ano").textContent = new Date().getFullYear();
+function calcularIMC(){
+ const peso=parseFloat(document.getElementById('peso').value);
+ const altura=parseFloat(document.getElementById('altura').value);
+ const resultado=document.getElementById('result');
+ if(!peso||!altura||peso<=0||altura<=0||altura>2.8){
+  resultado.textContent='Por favor, introduz um peso e uma altura válidos.';
+  return;
+ }
+ const imc=peso/(altura*altura);
+ let classificacao='';
+ if(imc<18.5) classificacao='Abaixo do peso';
+ else if(imc<25) classificacao='Faixa considerada saudável';
+ else if(imc<30) classificacao='Acima do peso';
+ else classificacao='Obesidade — procura orientação de um profissional de saúde';
+ resultado.textContent='IMC: '+imc.toFixed(1)+' — '+classificacao;
+}
+document.getElementById('ano').textContent=new Date().getFullYear();
 </script>
-
 </body>
 </html>
